@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6fc;color:#25253d;font-family:Inter,sans-serif}
+button{cursor:pointer;font-family:inherit}
+.app{min-height:100vh}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:245px;background:#19182f;color:white;padding:30px 20px}
+.sidebar h2{font-size:20px;display:flex;align-items:center;gap:10px}
+.sidebar h2 svg{color:#a99aff}
+.sidebar h2 span{color:#a99aff}
+.sidebar>p{margin:55px 10px 18px;font-size:10px;letter-spacing:2px;color:#8889a3}
+.nav{padding:14px 12px;display:flex;align-items:center;gap:12px;margin:8px 0;border-radius:8px;color:#aaaac0;font-size:13px}
+.nav svg{width:19px}
+.nav.active{background:#393351;color:white}
+.nav.active svg{color:#aa9aff}
+.side-footer{position:absolute;bottom:30px;font-size:9px;line-height:2;color:#8889a3;letter-spacing:1px}
+.main{margin-left:245px;padding:35px 5%;max-width:1600px}
+header{display:flex;justify-content:space-between;align-items:center}
+header small,.heading small,.panel>small{font-size:10px;letter-spacing:1.5px;font-weight:700;color:#9293a7}
+header h1{font-size:29px;margin:10px 0}
+header p{font-size:13px;color:#9293a7}
+.online{background:white;border-radius:25px;padding:12px 17px;font-size:12px;color:#299b72}
+.hero{margin:30px 0;padding:35px;background:linear-gradient(110deg,#24203f,#55468f);border-radius:17px;color:white;display:flex;justify-content:space-between;align-items:center}
+.badge{background:#ffffff20;padding:9px 13px;border-radius:20px;font-size:10px}
+.hero h2{font-size:30px;line-height:1.35;margin:20px 0 8px}
+.hero h2 span{color:#b9adff}
+.hero p{font-size:13px;color:#d3cee7}
+.hero-icon{width:100px;height:100px;color:#b9adff;opacity:.7;margin-right:30px}
+.upload-card,.panel{background:white;padding:25px;border:1px solid #eaeaf2;border-radius:13px}
+.upload-card h3,.panel h3{display:flex;align-items:center;gap:10px;font-size:15px}
+.upload-card h3 svg,.panel h3 svg{color:#7463dc}
+.dropzone{height:150px;margin:22px 0;border:2px dashed #d9d4ef;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#7463dc;cursor:pointer}
+.dropzone strong{font-size:13px;color:#34344c}
+.dropzone span{font-size:11px;color:#9696a8}
+.dropzone input{display:none}
+.primary,.secondary{border:0;padding:12px 17px;border-radius:8px;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;margin-right:8px}
+.primary{background:#6758d8;color:white}
+.primary:disabled{opacity:.6}
+.secondary{background:white;border:1px solid #dedaf0;color:#6253bd}
+.message{font-size:12px;color:#6758d8}
+.heading{display:flex;justify-content:space-between;align-items:center;margin:35px 0 17px}
+.heading h2{font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:18px}
+.stat{background:white;padding:22px;border:1px solid #eaeaf2;border-radius:12px;display:flex;flex-direction:column;gap:10px}
+.stat svg{color:#7463dc}
+.stat span{font-size:11px;color:#9293a7}
+.stat strong{font-size:25px}
+.analysis{display:grid;grid-template-columns:1fr 1.4fr;gap:18px;margin:18px 0}
+.score{font-size:48px;font-weight:800;color:#6758d8;margin:18px 0 0}
+.score small{font-size:15px;color:#999}
+.panel>p{font-size:12px;color:#9293a7}
+.progress{height:8px;background:#eeeafa;border-radius:20px;margin:18px 0 25px;overflow:hidden}
+.progress div{height:100%;background:#7463dc}
+.preview{margin-top:18px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:11px;margin-top:18px}
+th,td{padding:13px;border-bottom:1px solid #eee;white-space:nowrap}
+th{background:#f7f6fc;color:#6253bd}
+.actions{margin-top:18px;padding:23px;background:#eeecfb;border-radius:12px;display:flex;justify-content:space-between;align-items:center}
+.actions h3{margin:0;font-size:15px}
+.actions p{font-size:12px;color:#888}
+footer{text-align:center;padding:35px;color:#999;font-size:10px}
+@media(max-width:900px){.sidebar{width:70px;padding:25px 12px}.sidebar h2 span,.sidebar h2:not(svg),.sidebar>p,.side-footer{font-size:0}.sidebar h2{font-size:0}.nav{font-size:0;justify-content:center}.main{margin-left:70px;padding:20px}.stats{grid-template-columns:repeat(2,1fr)}.analysis{grid-template-columns:1fr}}
+@media(max-width:550px){.hero-icon{display:none}.actions{flex-direction:column;align-items:flex-start;gap:15px}}

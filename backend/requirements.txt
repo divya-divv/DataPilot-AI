@@ -1,0 +1,10 @@
+fastapi==0.168.1
+uvicorn==0.40.0
+pandas==3.0.3
+numpy==2.4.6
+pydantic==2.13.4
+python-multipart==0.0.32
+email-validator==2.4.0
+openpyxl==3.1.5
+xlrd>=2.0.1
+reportlab==5.1.3

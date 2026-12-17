@@ -1,0 +1,63 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Private databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded datasets and generated files
+uploads/
+backend/uploads/
+reports/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.DS_Store
+
+# Local backups
+backend/*backup*.py
+backend/main_before_*.py
+backend/main_broken_*.py
+backend/main_error_copy.py
+frontend/*backup*
+frontend/*before_*
+
+# Server logs
+backend/server-*.txt
+backend/*.log
+
+# Frontend backup files
+frontend/src/App_backup*
+frontend/src/App_before*
+frontend/src/App_before_*
+
+# All deployment and safety backups
+**/*_before_*
+**/*backup*
+
+# Local data and generated files
+backend/uploads/
+backend/data/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
