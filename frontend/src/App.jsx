@@ -11,7 +11,7 @@ import {
 import "./App.css";
 import Auth from "./Auth.jsx";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+const API = import.meta.env.VITE_API_URL || "https://datapilot-ai-4kix.onrender.com";
 
 export default function App() {
   const [file, setFile] = useState(null);
@@ -656,3 +656,4 @@ export default function App() {
     </div>
   );
 }
+
